@@ -1,0 +1,5 @@
+{
+  "name": "Test",
+  "description": "An application that allows users to create AI-based character images using Gemini. Upload an image, provide descriptions, and generate unique visuals.",
+  "requestFramePermissions": []
+}
